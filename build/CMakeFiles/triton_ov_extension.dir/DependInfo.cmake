@@ -1,0 +1,25 @@
+
+# Consider dependencies only in project.
+set(CMAKE_DEPENDS_IN_PROJECT_ONLY OFF)
+
+# The set of languages for which implicit dependencies are needed:
+set(CMAKE_DEPENDS_LANGUAGES
+  )
+
+# The set of dependency files which are needed:
+set(CMAKE_DEPENDS_DEPENDENCY_FILES
+  "/home/icx-6338/ynimmaga/triton_ov_extension/src/triton_add_eval.cpp" "CMakeFiles/triton_ov_extension.dir/src/triton_add_eval.cpp.o" "gcc" "CMakeFiles/triton_ov_extension.dir/src/triton_add_eval.cpp.o.d"
+  "/home/icx-6338/ynimmaga/triton_ov_extension/src/triton_add_op.cpp" "CMakeFiles/triton_ov_extension.dir/src/triton_add_op.cpp.o" "gcc" "CMakeFiles/triton_ov_extension.dir/src/triton_add_op.cpp.o.d"
+  "/home/icx-6338/ynimmaga/triton_ov_extension/src/triton_extension.cpp" "CMakeFiles/triton_ov_extension.dir/src/triton_extension.cpp.o" "gcc" "CMakeFiles/triton_ov_extension.dir/src/triton_extension.cpp.o.d"
+  )
+
+# Targets to which this target links which contain Fortran sources.
+set(CMAKE_Fortran_TARGET_LINKED_INFO_FILES
+  )
+
+# Targets to which this target links which contain Fortran sources.
+set(CMAKE_Fortran_TARGET_FORWARD_LINKED_INFO_FILES
+  )
+
+# Fortran module output directory.
+set(CMAKE_Fortran_TARGET_MODULE_DIR "")
